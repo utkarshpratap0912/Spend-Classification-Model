@@ -1,0 +1,8 @@
+pandas
+numpy
+faker
+openpyxl
+scikit-learn
+transformers 
+datasets 
+torch
